@@ -1,4 +1,4 @@
-# 06 — Tipos Algébricos
+# Aula: Tipos Algébricos
 
 Exemplos de código da aula sobre **tipos algébricos** (Algebraic Data Types — ADTs) em Scala 3, cobrindo `case class`, `sealed trait`, pattern matching e extratores.
 
